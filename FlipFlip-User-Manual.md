@@ -20,7 +20,7 @@ Click "Add Scene" on the main screen.
 
 The interface for editing a scene looks like this:
 
-![](https://github.com/ififfy/flipflip/raw/master/screenshot2.png)
+![](https://github.com/ififfy/flipflip/raw/master/doc_images/scene_details.png)
 
 ## Sources
 
@@ -49,3 +49,33 @@ Once you've created this file, click `Import URL`. You'll see a text field where
 #### Bonus: Gooninator import
 
 If you have some saved links from the beloved, retired web app Gooninator, as well as local backups of the blogs you used, you can switch over to the Gooninator tab of this dialog. Paste the Gooninator URL, and select the directory where you kept your blog backups.
+
+## Timing
+
+This section determines how long each image is displayed for. You can either type a custom constant value in milliseconds, or choose one of the "variable" options that transition between fast and slow speeds over time.
+
+## Effects
+
+### Cross-fade
+
+When showing a new image, fade it in slowly instead of blinking it in quickly.
+
+### Zoom
+
+Images can zoom in, out, or not at all. The duration of the zoom is configurable. If images appear to zoom too quickly, simply make the zoom length longer.
+
+### Overlay
+
+You can overlay the images from another scene on top of the scene you're in. If you have a scene showing photos of puppies, and another scene with photos of kittens, you can show the kittens over the puppies at 50% transparency. Audio and text from overlay scenes is ignored; only images are used.
+
+## Images
+
+You can filter out animated or still images.
+
+## Text
+
+Text can be displayed over the image slideshow. Text comes from text files on your computer or on the web. If the text is hosted on Hastebin, you can simply use the ID, but you could also use the raw URL.
+
+## Audio
+
+If you choose a web-compatible audio file, it will be looped while the slideshow is playing. If you pause and unpause, the file will be resumed from where you left off.
