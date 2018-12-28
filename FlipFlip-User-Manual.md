@@ -20,6 +20,6 @@ Click "Add Scene" on the main screen.
 
 The interface for editing a scene looks like this:
 
-![](screenshot2.png)
+![](https://github.com/ififfy/flipflip/raw/master/screenshot2.png)
 
 ## Directories
