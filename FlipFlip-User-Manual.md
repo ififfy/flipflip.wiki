@@ -66,7 +66,7 @@ Images can zoom in, out, or not at all. The duration of the zoom is configurable
 
 ### Overlay
 
-You can overlay the images from another scene on top of the scene you're in. If you have a scene showing photos of puppies, and another scene with photos of kittens, you can show the kittens over the puppies at 50% transparency. Audio and text from overlay scenes is ignored; only images are used.
+You can overlay the images from another scene on top of the scene you're in. If you have a scene showing photos of puppies, and another scene with photos of kittens, you can show the kittens over the puppies at (for example) 50% transparency. Audio and text from overlay scenes is ignored; only images are used.
 
 ## Images
 
