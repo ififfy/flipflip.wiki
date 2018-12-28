@@ -17,3 +17,9 @@ A _scene_ is a collection of settings: which images to show, what timing to use,
 Click "Add Scene" on the main screen.
 
 # Scenes
+
+The interface for editing a scene looks like this:
+
+![](/screenshot2.png)
+
+## Directories
