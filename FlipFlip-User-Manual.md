@@ -20,6 +20,6 @@ Click "Add Scene" on the main screen.
 
 The interface for editing a scene looks like this:
 
-![](/screenshot2.png)
+![](screenshot2.png)
 
 ## Directories
