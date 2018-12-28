@@ -45,3 +45,7 @@ Then you can either save that file to your computer, or uploaded it to a text fi
 Once you've created this file, click `Import URL`. You'll see a text field where you can either paste the URL where your text file is hosted online, or browse your computer for where you saved it locally.
 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/import_url_modal.png)
+
+#### Bonus: Gooninator import
+
+If you have some saved links from the beloved, retired web app Gooninator, as well as local backups of the blogs you used, you can switch over to the Gooninator tab of this dialog. Paste the Gooninator URL, and select the directory where you kept your blog backups.
