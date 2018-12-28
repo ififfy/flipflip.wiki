@@ -76,6 +76,8 @@ You can filter out animated or still images.
 
 Text can be displayed over the image slideshow. Text comes from text files on your computer or on the web. If the text is hosted on Hastebin, you can simply use the ID, but you could also use the raw URL.
 
+[How to create caption scripts](https://github.com/ififfy/flipflip/wiki/Caption-script-format)
+
 ## Audio
 
 If you choose a web-compatible audio file, it will be looped while the slideshow is playing. If you pause and unpause, the file will be resumed from where you left off.
