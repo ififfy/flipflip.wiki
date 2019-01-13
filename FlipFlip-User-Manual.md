@@ -24,7 +24,7 @@ The interface for editing a scene looks like this:
 
 ## Sources
 
-The section at the top, labeled "Sources," is a list of all the places FlipFlip will find images to show. Currently, there are two kinds of sources: local files, and URL lists.
+The section at the very bottom, labeled "Sources," is a list of all the places FlipFlip will find images to show. Currently, there are two kinds of sources: local files, and URL lists.
 
 ### Local files
 
