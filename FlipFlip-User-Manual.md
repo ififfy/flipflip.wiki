@@ -148,6 +148,9 @@ To tag a source in the Library, click the name of the source. This will start a 
 #### Filtering
 To assist in search and management, a tag filter has been implemented. This will appear once you have at least 1 tagged source. To use it, just click on the drop down and choose the tags you would like to filter by. Alternatively, select `<Untagged>` to see all of your sources with no tags.
 
+### Importing Library Sources in Scene
+To import Library sources into a Scene click the "+ Add From Library" button from the scene detail page. This will bring you to a view of your Library with checkboxes next to each source. You can filter and sort this list to assist with locating sources. After you are done selecting the sources you want, click "Import Selected". Your selected sources will now appear in the scene.
+
 ## 3. Scene Generators
 Once you have at least 1 source in the Library and 1 tag, the "+ Add Scene Generator" button will become active on the home page. This powerful tool allows us to use weights tags to randomly generate sources for a Scene. All other Scene configurations are retained.
 
