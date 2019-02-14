@@ -183,9 +183,7 @@ Once you have generated a scene, you can click the "Previous Scene" button on th
 ## 8. Export/Import Scenes
 FlipFlip makes it easy to share your Scenes with others!
 
-NOTE: _Due to the nature of FlipFlip scenes, we don't recommend you try and export/import scenes with local directories. This will technically work, but the exporter/importer would have to have the same file paths (or will have to modify them manually)._
-
-Any exported generators will be imported as regular scenes.
+NOTE: _Due to the nature of FlipFlip scenes, we don't recommend you try and export/import scenes with local directories. This will technically work, but the exporter/importer would have to have the same file paths (or will have to modify them manually). In addition, any exported generators will be imported as regular scenes._
 
 ### Export
 To export, click the Scene you want to export and click the "Export Scene" button in the top left. You will be prompted to save a file. This file is just a long line of text which holds the data about your Scene's configuration. You can also just post this text online for someone to import with (you don't have to share the file directly).
