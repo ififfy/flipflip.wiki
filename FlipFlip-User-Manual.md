@@ -152,12 +152,12 @@ To assist in search and management, a tag filter has been implemented. This will
 To import Library sources into a Scene click the "+ Add From Library" button from the scene detail page. This will bring you to a view of your Library with checkboxes next to each source. You can filter and sort this list to assist with locating sources. After you are done selecting the sources you want, click "Import Selected". Your selected sources will now appear in the scene.
 
 ## 3. Scene Generators
-Once you have at least 1 source in the Library and 1 tag, the "+ Add Scene Generator" button will become active on the home page. This powerful tool allows us to use weights tags to randomly generate sources for a Scene. All other Scene configurations are retained.
+Scene Generators are a special kind of scene that uses weighted tags to generate a randomly selected list of sources from the Library.
 
-Click "+ Add Scene Generator" to make a new generator
+Once you have at least 1 source and 1 tag in the Library, you can click "+ Add Scene Generator" on the home page to make a new generator.
 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/generator.png)
-When you return to the home page, you will see your new generator in the list of scenes (4), however, generators are distinguished with a bold border (5).
+When you return to the home page, you will see your new generator in the list of scenes (4), however, generators are distinguished with a **bold** border (5).
 
 ### Weighting Tags
 Each tag can be weighted in 1 of 3 ways:
@@ -179,3 +179,5 @@ Once you have weighted each tag to your preference, click "Generate Scene". This
 Any changes to Timing/Effects/etc. here will be persisted between generated scenes (using this generator). The only thing that gets overridden when you click "Generate Scene" is the list of sources. If you are particularly fond of a generated scene, you can click "Save as New Scene" to save these sources as their own stand-alone Scene.
 
 Once you have generated a scene, you can click the "Previous Scene" button on the tag weights screen to go back to the last scene generated (and not generate new sources).
+
+8. Export/Import Scenes
