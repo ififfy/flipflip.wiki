@@ -154,3 +154,25 @@ Once you have at least 1 source in the Library and 1 tag, the "+ Add Scene Gener
 Click "+ Add Scene Generator" to make a new generator
 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/generator.png)
+When you return to the home page, you will see your new generator in the list of scenes (4), however, generators are distinguished with a bold border (5).
+
+### Weighting Tags
+Each tag can be weighted in 1 of 3 ways:
+
+#### Weight
+This will be the most commonly used option. The weight value (modified with the slider) acts as a ratio for each tag in relation to other tag weights. _Weight is **not** the same as percentage_. The calculated percentage is shown next to the weight to help make results clear.
+
+For example, if 3 tags each have weight 1, the ratio would be `1:1:1` or ~33% each. This would be _the same_ as if they were all weighted as 50 (i.e. `50:50:50` == `1:1:1`).
+
+#### Require
+This weight means that all sources _must have_ this tag.
+
+#### Exclude
+This weight means that all sources _must **not** have_ this tag.
+
+### Generate Scene
+Once you have weighted each tag to your preference, click "Generate Scene". This will use the tags weights you set up to generate a random selection of sources for your scene. The default max number of sources is 300, but you can lower or raise this to meet your needs.
+
+Any changes to Timing/Effects/etc. here will be persisted between generated scenes (using this generator). The only thing that gets overridden when you click "Generate Scene" is the list of sources. If you are particularly fond of a generated scene, you can click "Save as New Scene" to save these sources as their own stand-alone Scene.
+
+Click "Back" to return to the tag weights form. Once you have generated a scene, you can click the "Previous Scene" button to go back to the last scene generated (and not generate new sources).
