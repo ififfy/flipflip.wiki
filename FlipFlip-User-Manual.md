@@ -149,3 +149,8 @@ To tag a source in the Library, click the name of the source. This will start a 
 To assist in search and management, a tag filter has been implemented. This will appear once you have at least 1 tagged source. To use it, just click on the drop down and choose the tags you would like to filter by. Alternatively, select `<Untagged>` to see all of your sources with no tags.
 
 ## 3. Scene Generators
+Once you have at least 1 source in the Library and 1 tag, the "+ Add Scene Generator" button will become active on the home page. This powerful tool allows us to use weights tags to randomly generate sources for a Scene. All other Scene configurations are retained.
+
+Click "+ Add Scene Generator" to make a new generator
+
+![](https://github.com/ififfy/flipflip/raw/master/doc_images/generator.png)
