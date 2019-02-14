@@ -19,7 +19,7 @@ _Note: Some of these features (3 & 7) will be disabled until they are relevant_
 5. Scene Generator (bold border)
 6. Sort Scenes (Alphabetically ↕️, by Date Added ↕️, by Type)
 7. Open Random Scene
-8. [Import Scene](#8-import-scene)
+8. [Import Scene](#8-scene-export-import)
 9. [FlipFlip Config](#9-flipflip-config)
 
 ## 1. Adding Scenes
@@ -116,8 +116,9 @@ While a scene is playing, you can right click on an image to get more informatio
 
 ## 2. Library
 Introduced in v2.0, the Library is a place for you to collect and manage all your sources. If you had previously used FlipFlip before v2.0, the Library will be automatically populated with all your Scenes' sources when you first start v2.0.
+To access the library just click "Library" (2) on the home page.
 
-![](https://github.com/ififfy/flipflip/raw/master/doc_images/image_library.png)
+![](https://github.com/ififfy/flipflip/raw/master/doc_images/library.png)
 
 ### Adding sources
-Sources are added to the Library just like [a Scene]()
+Sources are added to the Library just like [a Scene](#sources). 
