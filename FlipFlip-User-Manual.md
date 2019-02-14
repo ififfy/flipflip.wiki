@@ -1,5 +1,4 @@
 # What is FlipFlip?
-
 FlipFlip shows a slideshow of randomly chosen images, with lots of bells and whistles.
 
 # Setup
@@ -13,96 +12,103 @@ When you first open FlipFlip, you should see a screen like this:
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/flipflip_home_numbered.png)
 _Note: Some of these features (3 & 7) will be disabled until they are relevant_
 
-## 1. Adding Scenes
+1. [Add Scene](#1-adding-scenes)
+2. [Library](#2-library)
+3. [Add Scene Generator(#3-adding-scene-generators)
+4. Scenes
+5. Scene Generator (bold border)
+6. Sort Scenes (Alphabetically ↕️, by Date Added ↕️, by Type)
+7. Open Random Scene
+8. [Import Scene](#8-import-scene)
+9. [FlipFlip Config](#9-flipflip-config)
 
+## 1. Adding Scenes
 A **Scene** is the main component of FlipFlip. Each Scene consists of collection of slideshow settings: which images to show, what timing to use, what effects, and more.
 
-To create your first Scene, click "+ Add Scene" (1).
-
-### Scenes
-
-The interface for editing a scene looks like this:
+To create your first Scene, click "+ Add Scene" (1). You will be brought to the Scene Detail page. When you return to the home page, you will see your new scene in the list of scenes (4).
 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/scene_details.png)
 
-## Sources
+### Sources
+The most important part of any Scene is its **Sources**. This is simply a list of all the places FlipFlip will find images to show. Currently, FlipFlip supports the following sources: Local Directory, Image List (text file), Tumblr Blog, Reddit Subreddit.
 
-The section at the very bottom, labeled "Sources," is a list of all the places FlipFlip will find images to show. Currently, there are two kinds of sources: local files, and URL lists.
+* Sources can be ordered Alphabetically, by Date Added, or by Type.
+* Sources can also be manually ordered by drag'n'dropping them.
+* To edit a source, click the ✏️ and then make your desired changes. _Note: Blank and duplicate sources will be automatically removed_
+* To delete a source, click the ❌.
+* To clear _all_ sources in a scene, click "- Remove All" and confirm.
 
-### Local files
+For information about adding from the Library, see the Library section below.
 
-The simplest way to use FlipFlip is to click `Add local files` and pick a directory on your computer that contains images. FlipFlip will search the entire directory, including subfolders, each time you click `Play`.
+#### Local Directory
+The simplest way to use FlipFlip is to click "+ Add local files" and pick a directory on your computer that contains images. FlipFlip will search the entire directory, including subfolders, each time you click "Play".
 
-### URL lists
-
+#### Image List
 If you want to load images from the web, you'll need to create a text file containing one URL per line, like this:
-
 ```
 https://cdn-images-1.medium.com/max/2000/0*vnYtP9N80SQ0pOOD.png
 https://cdn-images-1.medium.com/max/2000/0*P1UL5C8Lkyq7wd5P.png
 https://cdn-images-1.medium.com/max/2000/0*vnYtP9N80SQ0pOOD.png
 ```
-
 Then you can either save that file to your computer, or uploaded it to a text file hosting service like [Hastebin](https://hastebin.com) if you want to share it with others.
 
-Once you've created this file, click `Import URL`. You'll see a text field where you can either paste the URL where your text file is hosted online, or browse your computer for where you saved it locally.
+Once you've created this file, click "+ Add URL". Simply type or paste the path to your text file (remote or local).
 
-![](https://github.com/ififfy/flipflip/raw/master/doc_images/import_url_modal.png)
+#### Tumblr Blog
+Click "+ Add URL" and type or paste the url to a Tumblr blog (e.g. `http://<blog_name>.tumblr.com`).
 
-#### Bonus: Gooninator import
+#### Reddit Subreddit
+Click "+ Add URL" and type or paste the url to a Reddit subreddit (e.g. `http://www.reddit.com/r/<subreddit>`).
 
-If you have some saved links from the beloved, retired web app Gooninator, as well as local backups of the blogs you used, you can switch over to the Gooninator tab of this dialog. Paste the Gooninator URL, and select the directory where you kept your blog backups.
+#### Secret: Gooninator Import
+If you have some saved links from the beloved, retired web app Gooninator, you can import them into FlipFlip either as tumblr blogs (as they were before) or as local directories (to use your backups).
+
+To access this tool, click in the "Sources" area and then press **Alt+P**. You should then see a popup appear. Paste the Gooninator URL, and select whether you'd like to import these sources as Tumblr blogs or Local directories. If you choose to import as local directories, you must also configure the directory where you kept your blog backups.
 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/gooninator_import_modal.png)
 
 ## Timing
-
 This section determines how long each image is displayed for. You can either type a custom constant value in milliseconds, or choose one of the "variable" options that transition between fast and slow speeds over time.
 
 ## Effects
 
 ### Cross-fade
-
 When showing a new image, fade it in slowly instead of blinking it in quickly.
 
+### Background
+Choose either a Blurred background, or a solid color of your choosing.
+
 ### Zoom/Translate
-
-Images can zoom in, out, or not at all. The duration of the zoom is configurable. If images appear to zoom too quickly, simply make the zoom length longer.
-
-Images can also be translated horizontally and vertically to create custom Ken Burns effects.
+Images can zoom in, out, or not at all. The duration of the zoom is configurable. If images appear to zoom too quickly, simply make the zoom length longer. Images can also be translated horizontally and vertically to create custom Ken Burns effects.
 
 ### Overlay
-
 You can overlay the images from another scene on top of the scene you're in. If you have a scene showing photos of puppies, and another scene with photos of kittens, you can show the kittens over the puppies at (for example) 50% transparency. Audio and text from overlay scenes is ignored; only images are used.
 
-## Playback Controls
-
-Timing and Effect options can also be changed while playing a slideshow by mousing over the sidebar on the left
-
-![](https://github.com/ififfy/flipflip/raw/master/doc_images/player_options.png)
-
 ## Images
-
 Instead of all images, you can choose to display only animated gifs or only still images. In addition, the "Play Full GIF animations" option will prevent the slideshow from continuing until the entire gif animation has played (Note: If your timing delay is _longer_ than the gif animation, it will loop until that delay is reached)
 
-## Text
+## Audio
+If you choose a web-compatible audio file, it will be looped while the slideshow is playing. If you pause and unpause, the file will be resumed from where you left off.
 
-Text can be displayed over the image slideshow. Text comes from text files on your computer or on the web. If the text is hosted on Hastebin, you can simply use the ID, but you could also use the raw URL.
+## Text
+Text can be displayed over the image slideshow. Text comes from text files on your computer or on the web. If the text is hosted on Hastebin, you can simply use the ID, but you could also use the raw URL. Click "Font Options" to customize caption font typeface, size, and color. Captions display in 3 types: `blink`, `caption`, and `captionBig`. You can customize the font for each of these separately.
 
 [How to create caption scripts](https://github.com/ififfy/flipflip/wiki/Caption-script-format)
 
-## Audio
+## Playing Your Scene
+After you have added at least 1 source and configured your chosen effects, click "Play" to start the show!
 
-If you choose a web-compatible audio file, it will be looped while the slideshow is playing. If you pause and unpause, the file will be resumed from where you left off.
-
-## Scene Loading
-
+### Scene Loading
 While a scene (or it's overlay) is loading, a progress indicator will display showing the current source being loaded and the progress so far. If a scene finishes loading before its overlay, you will see a separate overlay loading indicator as well. When both the scene and overlay have loaded, the slideshow will begin
 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/scene_loading.png)
 
-## Image Info
+### Playback Controls
+Timing, Effect, Audio, and Text options can also be changed while playing a slideshow by mousing over the sidebar on the left
 
+![](https://github.com/ififfy/flipflip/raw/master/doc_images/player_options.png)
+
+## Image Info
 While a scene is playing, you can right click on an image to get its URL. In addition, there are options to copy this URL or Open it (will use your system's default app for opening that type of link). If the URL is for a local file, you are given options to view it in Explorer/Finder or delete it from the system (handy for pruning images you don't want in FlipFlip)
 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/image_context_menu.png)
