@@ -12,9 +12,9 @@ When you first open FlipFlip, you should see a screen like this:
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/flipflip_home_numbered.png)
 _Note: Some of these features (3 & 7) will be disabled until they are relevant_
 
-1. [Add Scene](#1-adding-scenes)
+1. [Add Scene](#1-scenes)
 2. [Library](#2-library)
-3. [Add Scene Generator](#3-adding-scene-generators)
+3. [Add Scene Generator](#3-scene-generators)
 4. Scenes (Drag'n'drop to manually order)
 5. Scene Generator (bold border)
 6. Sort Scenes (Alphabetically ↕️, by Date Added ↕️, by Type)
@@ -22,7 +22,7 @@ _Note: Some of these features (3 & 7) will be disabled until they are relevant_
 8. [Import Scene](#8-scene-export-import)
 9. [FlipFlip Config](#9-flipflip-config)
 
-## 1. Adding Scenes
+## 1. Scenes
 A **Scene** is the main component of FlipFlip. Each Scene consists of collection of slideshow settings: which images to show, what timing to use, what effects, and more.
 
 To create your first Scene, click "+ Add Scene" (1). You will be brought to the Scene Detail page. 
@@ -39,7 +39,7 @@ The most important part of any Scene is its **Sources**. This is simply a list o
 * To delete a source, click the ❌.
 * To clear _all_ sources in a scene, click "- Remove All" and confirm.
 
-For information about adding from the Library, see the Library section below.
+For information about adding from the Library, see the [Library](#2-library) section below. For information about exporting/importing a Scene, see the [Export/Import](#8-scene-export-import) section below.
 
 #### Local Directory
 The simplest way to use FlipFlip is to click "+ Add local files" and pick a directory on your computer that contains images. FlipFlip will search the entire directory, including subfolders, each time you click "Play".
@@ -120,5 +120,32 @@ To access the library just click "Library" (2) on the home page.
 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/library.png)
 
-### Adding sources
-Sources are added to the Library just like [a Scene](#sources). 
+### Adding Sources
+Sources are added to the Library and sorted just like in [a Scene](#sources). 
+
+### Tagging Sources
+The main power behind the Library (and driving force of [Scene Generators](#3-scene-generators)) is the tagging system. Currently, tags are displayed in the order they were added to each source. They can be manually re-ordered on each source by drag'n'drop.
+
+The first step is to add some tags. Click "Manage Tags" in the top right.
+
+#### Manage Tags
+From this screen, we can add, remove, and re-order our tags.
+
+* To add a new tag click "+ Add" and then type the name of the tag
+* To edit a tag, click on the tag and edit the name
+* To remove tags, click "- Remove Tags" and click the tags you wish to delete. When done click "Done" or "Back"
+* To manually re-order tags, simply drag'n'drop them. (This is the order which they will appear in the [Tagging interface]())
+
+When you are done managing tags, click "Back" to return to the Library
+
+![](https://github.com/ififfy/flipflip/raw/master/doc_images/manage_tags.png)
+
+#### Tagging a Source
+To tag a source in the Library, click the name of the source. This will start a Scene with just that source. To modify the tags, hover towards the bottom of the screen and you will see your tags appear. Toggle tags on/off as desired by clicking on them. When you're done, click "Back" to return to the Library.
+
+![](https://github.com/ififfy/flipflip/raw/master/doc_images/tagging.png)
+
+#### Filtering
+To assist in search and management, a tag filter has been implemented. This will appear once you have at least 1 tagged source. To use it, just click on the drop down and choose the tags you would like to filter by. Alternatively, select `<Untagged>` to see all of your sources with no tags.
+
+## 3. Scene Generators
