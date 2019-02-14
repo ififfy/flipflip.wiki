@@ -192,3 +192,6 @@ To export, click the Scene you want to export and click the "Export Scene" butto
 To import, click the Import arrow (8) on the home page. You will be prompted to select a file to import from. If you have a json export file, simply select it and your Scene will import. If you got a line of text from someone, paste it into a file and save it. Then pick that file during the import.
 
 ## 9. FlipFlip Config
+FlipFlip now allows you to configure default Scene effects and more! To access the Config page, click the little gear icon (9) on the home page
+
+![](https://github.com/ififfy/flipflip/raw/master/doc_images/config.png)
