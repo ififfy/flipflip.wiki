@@ -105,7 +105,7 @@ While a scene (or it's overlay) is loading, a progress indicator will display sh
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/scene_loading.png)
 
 #### Playback Controls
-Timing, Effect, Audio, and Text options can also be changed while playing a slideshow by mousing over the sidebar on the left
+Timing, Effect, Audio, and Text options can also be changed while playing a slideshow by hovering over the sidebar on the left
 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/player_options.png)
 
