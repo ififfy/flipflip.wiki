@@ -175,4 +175,4 @@ Once you have weighted each tag to your preference, click "Generate Scene". This
 
 Any changes to Timing/Effects/etc. here will be persisted between generated scenes (using this generator). The only thing that gets overridden when you click "Generate Scene" is the list of sources. If you are particularly fond of a generated scene, you can click "Save as New Scene" to save these sources as their own stand-alone Scene.
 
-Click "Back" to return to the tag weights form. Once you have generated a scene, you can click the "Previous Scene" button to go back to the last scene generated (and not generate new sources).
+Once you have generated a scene, you can click the "Previous Scene" button on the tag weights screen to go back to the last scene generated (and not generate new sources).
