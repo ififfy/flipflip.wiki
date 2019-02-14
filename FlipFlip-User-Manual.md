@@ -15,7 +15,7 @@ _Note: Some of these features (3 & 7) will be disabled until they are relevant_
 1. [Add Scene](#1-adding-scenes)
 2. [Library](#2-library)
 3. [Add Scene Generator](#3-adding-scene-generators)
-4. Scenes
+4. Scenes (Drag'n'drop to manually order)
 5. Scene Generator (bold border)
 6. Sort Scenes (Alphabetically ↕️, by Date Added ↕️, by Type)
 7. Open Random Scene
