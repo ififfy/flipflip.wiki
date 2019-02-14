@@ -5,7 +5,7 @@ _Note: Some of these features (3 & 7) will be disabled until they are relevant_
 
 1. [Add Scene](#1-scenes)
 2. [Library](#2-library)
-3. [Add Scene Generator](#3-scene-generators) (Appears when Library has at least 1 Source and 1 Tag)
+3. [Add Scene Generator](#3-scene-generators) (Enables when Library has at least 1 Source and 1 Tag)
 4. Scenes (Drag'n'drop to manually order)
 5. Scene Generator (bold border)
 6. Sort Scenes (Alphabetically ↕️, by Date Added ↕️, by Type)
