@@ -14,7 +14,7 @@ _Note: Some of these features (3 & 7) will be disabled until they are relevant_
 
 1. [Add Scene](#1-adding-scenes)
 2. [Library](#2-library)
-3. [Add Scene Generator(#3-adding-scene-generators)
+3. [Add Scene Generator](#3-adding-scene-generators)
 4. Scenes
 5. Scene Generator (bold border)
 6. Sort Scenes (Alphabetically ↕️, by Date Added ↕️, by Type)
