@@ -1,12 +1,3 @@
-# What is FlipFlip?
-FlipFlip shows a slideshow of randomly chosen images, with lots of bells and whistles.
-
-# Setup
-Download the latest release from here: https://github.com/ififfy/flipflip/releases/latest. No installation necessary, just run `FlipFlip`.
-
-##### Mac-specific notes
-Right-click the app and pick "Open". Click through all the dumb prompts until it opens.
-
 # Getting Started
 When you first open FlipFlip, you should see a screen like this:
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/flipflip_home_numbered.png)
