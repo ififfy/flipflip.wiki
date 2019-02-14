@@ -2,19 +2,26 @@
 
 FlipFlip shows a slideshow of randomly chosen images, with lots of bells and whistles.
 
-# Getting started
+# Setup
+Download the latest release from here: https://github.com/ififfy/flipflip/releases/latest. No installation necessary, just run `FlipFlip`.
 
-Download the latest release from here: https://github.com/ififfy/flipflip/releases/latest
-
-## Mac-specific notes
-
+##### Mac-specific notes
 Right-click the app and pick "Open". Click through all the dumb prompts until it opens.
+
+
+# Getting Started
+
+When you first open FlipFlip, you should see a screen like this:
+![](https://github.com/ififfy/flipflip/raw/master/doc_images/flipflip_home_numbered.png)
+
 
 ## Your first scene
 
 A _scene_ is a collection of settings: which images to show, what timing to use, what effects, and more.
 
 Click "Add Scene" on the main screen.
+
+![](https://github.com/ififfy/flipflip/raw/master/doc_images/scene_details.png)
 
 # Scenes
 
