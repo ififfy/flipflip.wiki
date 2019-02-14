@@ -68,48 +68,50 @@ To access this tool, click in the "Sources" area and then press **Alt+P**. You s
 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/gooninator_import_modal.png)
 
-## Timing
+### Timing
 This section determines how long each image is displayed for. You can either type a custom constant value in milliseconds, or choose one of the "variable" options that transition between fast and slow speeds over time.
 
-## Effects
+### Effects
 
-### Cross-fade
+#### Cross-fade
 When showing a new image, fade it in slowly instead of blinking it in quickly.
 
-### Background
+#### Background
 Choose either a Blurred background, or a solid color of your choosing.
 
-### Zoom/Translate
+#### Zoom/Translate
 Images can zoom in, out, or not at all. The duration of the zoom is configurable. If images appear to zoom too quickly, simply make the zoom length longer. Images can also be translated horizontally and vertically to create custom Ken Burns effects.
 
-### Overlay
+#### Overlay
 You can overlay the images from another scene on top of the scene you're in. If you have a scene showing photos of puppies, and another scene with photos of kittens, you can show the kittens over the puppies at (for example) 50% transparency. Audio and text from overlay scenes is ignored; only images are used.
 
-## Images
+### Images
 Instead of all images, you can choose to display only animated gifs or only still images. In addition, the "Play Full GIF animations" option will prevent the slideshow from continuing until the entire gif animation has played (Note: If your timing delay is _longer_ than the gif animation, it will loop until that delay is reached)
 
-## Audio
+### Audio
 If you choose a web-compatible audio file, it will be looped while the slideshow is playing. If you pause and unpause, the file will be resumed from where you left off.
 
-## Text
+### Text
 Text can be displayed over the image slideshow. Text comes from text files on your computer or on the web. If the text is hosted on Hastebin, you can simply use the ID, but you could also use the raw URL. Click "Font Options" to customize caption font typeface, size, and color. Captions display in 3 types: `blink`, `caption`, and `captionBig`. You can customize the font for each of these separately.
 
 [How to create caption scripts](https://github.com/ififfy/flipflip/wiki/Caption-script-format)
 
-## Playing Your Scene
+### Playing Your Scene
 After you have added at least 1 source and configured your chosen effects, click "Play" to start the show!
 
-### Scene Loading
+#### Scene Loading
 While a scene (or it's overlay) is loading, a progress indicator will display showing the current source being loaded and the progress so far. If a scene finishes loading before its overlay, you will see a separate overlay loading indicator as well. When both the scene and overlay have loaded, the slideshow will begin
 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/scene_loading.png)
 
-### Playback Controls
+#### Playback Controls
 Timing, Effect, Audio, and Text options can also be changed while playing a slideshow by mousing over the sidebar on the left
 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/player_options.png)
 
-## Image Info
+### Image Info
 While a scene is playing, you can right click on an image to get more information about it. The image's source and individual URL are always shown (click to copy to the clipboard). You can also choose to open the source or image directly (will use your system's default app for opening that type of link). If the URL is for a local file, you are given options to view it in Explorer/Finder or delete it from the system (handy for pruning images you don't want in FlipFlip).
 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/image_context_menu.png)
+
+## 2. Library
