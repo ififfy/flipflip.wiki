@@ -115,7 +115,7 @@ While a scene is playing, you can right click on an image to get more informatio
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/image_context_menu.png)
 
 ## 2. Library
-Introduced in v2.0, the Library is a place for you to collect and manage all your sources. If you had previously used FlipFlip before v2.0, the Library will be automatically populated with all your Scenes' sources when you first start v2.0.
+Introduced in v2.0, the Library is a place for you to collect and manage all your sources. If you had previously used FlipFlip before v2.0, the Library will be automatically populated with all your Scenes' sources.
 To access the library just click "Library" (2) on the home page.
 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/library.png)
