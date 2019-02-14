@@ -25,9 +25,10 @@ _Note: Some of these features (3 & 7) will be disabled until they are relevant_
 ## 1. Adding Scenes
 A **Scene** is the main component of FlipFlip. Each Scene consists of collection of slideshow settings: which images to show, what timing to use, what effects, and more.
 
-To create your first Scene, click "+ Add Scene" (1). You will be brought to the Scene Detail page. When you return to the home page, you will see your new scene in the list of scenes (4).
+To create your first Scene, click "+ Add Scene" (1). You will be brought to the Scene Detail page. 
 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/scene_details.png)
+When you return to the home page, you will see your new scene in the list of scenes (4).
 
 ### Sources
 The most important part of any Scene is its **Sources**. This is simply a list of all the places FlipFlip will find images to show. Currently, FlipFlip supports the following sources: Local Directory, Image List (text file), Tumblr Blog, Reddit Subreddit.
