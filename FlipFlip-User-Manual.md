@@ -25,10 +25,10 @@ _Note: Some of these features (3 & 7) will be disabled until they are relevant_
 ## 1. Scenes
 A **Scene** is the main component of FlipFlip. Each Scene consists of collection of slideshow settings: which images to show, what timing to use, what effects, and more.
 
-To create your first Scene, click "+ Add Scene" (1). You will be brought to the Scene Detail page. 
+To create a Scene, click "+ Add Scene" (1). You will be brought to the Scene Detail page. 
 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/scene_details.png)
-When you return to the home page, you will see your new scene in the list of scenes (4).
+When you return to the Home page, you will see your new scene in the list of Scenes (4).
 
 ### Sources
 The most important part of any Scene is its **Sources**. This is simply a list of all the places FlipFlip will find images to show. Currently, FlipFlip supports the following sources: Local Directory, Image List (text file), Tumblr Blog, Reddit Subreddit.
@@ -56,13 +56,13 @@ Then you can either save that file to your computer, or uploaded it to a text fi
 Once you've created this file, click "+ Add URL". Simply type or paste the path to your text file (remote or local).
 
 #### Tumblr Blog
-Click "+ Add URL" and type or paste the url to a Tumblr blog (e.g. `http://<blog_name>.tumblr.com`).
+Click "+ Add URL" and type or paste the URL to a Tumblr blog (e.g. `http://<blog_name>.tumblr.com`).
 
 #### Reddit Subreddit
-Click "+ Add URL" and type or paste the url to a Reddit subreddit (e.g. `http://www.reddit.com/r/<subreddit>`).
+Click "+ Add URL" and type or paste the URL to a Reddit subreddit (e.g. `http://www.reddit.com/r/<subreddit>`).
 
 #### Secret: Gooninator Import
-If you have some saved links from the beloved, retired web app Gooninator, you can import them into FlipFlip either as tumblr blogs (as they were before) or as local directories (to use your backups).
+If you have some saved links from the beloved, retired web app Gooninator, you can import them into FlipFlip either as Tumblr blogs (as they were before) or as local directories (to use your backups).
 
 To access this tool, click in the "Sources" area and then press **Alt+P**. You should then see a popup appear. Paste the Gooninator URL, and select whether you'd like to import these sources as Tumblr blogs or Local directories. If you choose to import as local directories, you must also configure the directory where you kept your blog backups.
 
@@ -77,13 +77,13 @@ This section determines how long each image is displayed for. You can either typ
 When showing a new image, fade it in slowly instead of blinking it in quickly.
 
 #### Background
-Choose either a Blurred background, or a solid color of your choosing.
+Choose either a blurred background, or a solid color of your choosing.
 
 #### Zoom/Translate
 Images can zoom in, out, or not at all. The duration of the zoom is configurable. If images appear to zoom too quickly, simply make the zoom length longer. Images can also be translated horizontally and vertically to create custom Ken Burns effects.
 
 #### Overlay
-You can overlay the images from another scene on top of the scene you're in. If you have a scene showing photos of puppies, and another scene with photos of kittens, you can show the kittens over the puppies at (for example) 50% transparency. Audio and text from overlay scenes is ignored; only images are used.
+You can overlay the images from another Scene on top of the Scene you're in. If you have a Scene showing photos of puppies, and another Scene with photos of kittens, you can show the kittens over the puppies at (for example) 50% transparency. Audio and text from overlay Scenes is ignored; only images are used.
 
 ### Images
 Instead of all images, you can choose to display only animated gifs or only still images. In addition, the "Play Full GIF animations" option will prevent the slideshow from continuing until the entire gif animation has played (Note: If your timing delay is _longer_ than the gif animation, it will loop until that delay is reached)
@@ -92,7 +92,9 @@ Instead of all images, you can choose to display only animated gifs or only stil
 If you choose a web-compatible audio file, it will be looped while the slideshow is playing. If you pause and unpause, the file will be resumed from where you left off.
 
 ### Text
-Text can be displayed over the image slideshow. Text comes from text files on your computer or on the web. If the text is hosted on Hastebin, you can simply use the ID, but you could also use the raw URL. Click "Font Options" to customize caption font typeface, size, and color. Captions display in 3 types: `blink`, `caption`, and `captionBig`. You can customize the font for each of these separately.
+Text can be displayed over the image slideshow. Text comes from text files on your computer or on the web. If the text is hosted on Hastebin, you can simply use the ID, but you could also use the raw URL.
+
+Click "Font Options" to customize caption font typeface, size, and color. Captions display in 3 types: `blink`, `caption`, and `captionBig`. You can customize the font for each of these separately.
 
 [How to create caption scripts](https://github.com/ififfy/flipflip/wiki/Caption-script-format)
 
@@ -100,7 +102,7 @@ Text can be displayed over the image slideshow. Text comes from text files on yo
 After you have added at least 1 source and configured your chosen effects, click "Play" to start the show!
 
 #### Scene Loading
-While a scene (or it's overlay) is loading, a progress indicator will display showing the current source being loaded and the progress so far. If a scene finishes loading before its overlay, you will see a separate overlay loading indicator as well. When both the scene and overlay have loaded, the slideshow will begin
+While a Scene (or it's overlay) is loading, a progress indicator will display showing the current source being loaded and the progress so far. If a Scene finishes loading before its overlay, you will see a separate overlay loading indicator as well. When both the Scene and overlay have loaded, the slideshow will begin
 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/scene_loading.png)
 
@@ -110,13 +112,13 @@ Timing, Effect, Audio, and Text options can also be changed while playing a slid
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/player_options.png)
 
 #### Image Info
-While a scene is playing, you can right click on an image to get more information about it. The image's source and individual URL are always shown (click to copy to the clipboard). You can also choose to open the source or image directly (will use your system's default app for opening that type of link). If the URL is for a local file, you are given options to view it in Explorer/Finder or delete it from the system (handy for pruning images you don't want in FlipFlip).
+While a Scene is playing, you can right click on an image to get more information about it. The image's source and individual URL are always shown (click to copy to the clipboard). You can also choose to open the source or image directly (will use your system's default app for opening that type of link). If the URL is for a local file, you are given options to view it in Explorer/Finder or delete it from the system (handy for pruning images you don't want in FlipFlip).
 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/image_context_menu.png)
 
 ## 2. Library
-Introduced in v2.0, the Library is a place for you to collect and manage all your sources. If you had previously used FlipFlip before v2.0, the Library will be automatically populated with all your Scenes' sources.
-To access the library just click "Library" (2) on the home page.
+Introduced in v2.0, the **Library** is a place for you to collect and manage all your sources. If you had previously used FlipFlip before v2.0, the Library will be automatically populated with all your Scenes' sources.
+To access the Library just click "Library" (2) on the home page.
 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/library.png)
 
@@ -124,7 +126,7 @@ To access the library just click "Library" (2) on the home page.
 Sources are added to the Library and sorted just like in [a Scene](#sources). 
 
 ### Tagging Sources
-The main power behind the Library (and driving force of [Scene Generators](#3-scene-generators)) is the tagging system. Currently, tags are displayed in the order they were added to each source. They can be manually re-ordered on each source by drag'n'drop.
+The main power behind the Library (and driving force of [Scene Generators](#3-scene-generators)) is the tagging system. Currently, **Tags** are displayed in the order they were added to each source. They can be manually re-ordered on each source by drag'n'drop.
 
 The first step is to add some tags. Click "Manage Tags" in the top right.
 
@@ -152,12 +154,12 @@ To assist in search and management, a tag filter has been implemented. This will
 To import Library sources into a Scene click the "+ Add From Library" button from the scene detail page. This will bring you to a view of your Library with checkboxes next to each source. You can filter and sort this list to assist with locating sources. After you are done selecting the sources you want, click "Import Selected". Your selected sources will now appear in the scene.
 
 ## 3. Scene Generators
-Scene Generators are a special kind of scene that uses weighted tags to generate a randomly selected list of sources from the Library.
+**Scene Generators** are a special kind of Scene that uses weighted tags to generate a randomly selected list of sources from the Library.
 
-Once you have at least 1 source and 1 tag in the Library, you can click "+ Add Scene Generator" on the home page to make a new generator.
+Once you have at least 1 source and 1 tag in the Library, you can click "+ Add Scene Generator" on the Home page to make a new Generator.
 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/generator.png)
-When you return to the home page, you will see your new generator in the list of scenes (4), however, generators are distinguished with a **bold** border (5).
+When you return to the Home page, you will see your new Generator in the list of Scenes (4), however, Generators are distinguished with a **bold** border (5).
 
 ### Weighting Tags
 Each tag can be weighted in 1 of 3 ways:
@@ -174,32 +176,32 @@ This weight means that all sources _must have_ this tag.
 This weight means that all sources _must **not** have_ this tag.
 
 ### Generate Scene
-Once you have weighted each tag to your preference, click "Generate Scene". This will use the tags weights you set up to generate a random selection of sources for your scene. The default max number of sources is 300, but you can lower or raise this to meet your needs.
+Once you have weighted each tag to your preference, click "Generate Scene". This will use the tags weights you set up to generate a random selection of sources for your Scene. The default max number of sources is 300, but you can lower or raise this to meet your needs.
 
-Any changes to Timing/Effects/etc. here will be persisted between generated scenes (using this generator). The only thing that gets overridden when you click "Generate Scene" is the list of sources. If you are particularly fond of a generated scene, you can click "Save as New Scene" to save these sources as their own stand-alone Scene.
+Any changes to Timing/Effects/etc. here will be persisted between generated Scenes (using this Generator). The only thing that gets overridden when you click "Generate Scene" is the list of sources. If you are particularly fond of a generated Scene, you can click "Save as New Scene" to save these sources as their own stand-alone Scene.
 
-Once you have generated a scene, you can click the "Previous Scene" button on the tag weights screen to go back to the last scene generated (and not generate new sources).
+Once you have generated a Scene, you can click the "Previous Scene" button on the tag weights screen to go back to the last Scene generated (and not generate new sources).
 
 ## 8. Export/Import Scenes
 FlipFlip makes it easy to share your Scenes with others!
 
-NOTE: _Due to the nature of FlipFlip scenes, we don't recommend you try and export/import scenes with local directories. This will technically work, but the exporter/importer would have to have the same file paths (or will have to modify them manually). In addition, any exported generators will be imported as regular scenes._
+NOTE: _Due to the nature of FlipFlip scenes, we don't recommend you try and export/import Scenes with local directories. This will technically work, but the exporter/importer would have to have the same file paths (or will have to modify them manually). In addition, any exported Generators will be imported as regular Scenes._
 
 ### Export
 To export, click the Scene you want to export and click the "Export Scene" button in the top left. You will be prompted to save a file. This file is just a long line of text which holds the data about your Scene's configuration. You can also just post this text online for someone to import with (you don't have to share the file directly).
 
 ### Import
-To import, click the Import arrow (8) on the home page. You will be prompted to select a file to import from. If you have a json export file, simply select it and your Scene will import. If you got a line of text from someone, paste it into a file and save it. Then pick that file during the import.
+To import, click the Import arrow (8) on the Home page. You will be prompted to select a file to import from. If you have a `.json` export file, simply select it and your Scene will import. If you got a line of text from someone, paste it into a file and save it. Then pick that file during the import.
 
 ## 9. FlipFlip Config
-FlipFlip now allows you to configure default Scene effects and more! To access the Config page, click the little gear icon (9) on the home page.
+FlipFlip now allows you to configure default Scene effects and more! To access the Config page, click the little gear icon (9) on the Home page.
 
 When you are done making changes to the Config, click "Apply" or "OK". Settings will only be saved if they are valid.
 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/config.png)
 
 ### Timing/Effects/Images/Text
-Configure default settings for each scene just like you would in the scene itself. These preferences will be applied whenever you create a new Scene (or Generator)
+Configure default settings for each Scene just like you would in the Scene itself. These preferences will be applied whenever you create a new Scene (or Generator)
 
 ### Caching
 These settings control the caching abilities of FlipFlip. By default, FlipFlip caches 500MB of images in the `appData` directory. However, you can customize the caching dir and max size by changing values here. Turning caching off will prevent FlipFlip from reading from or writing to the cache.
