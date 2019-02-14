@@ -1,1 +1,0 @@
-# [>> User manual <<](https://github.com/ififfy/flipflip/wiki/FlipFlip-User-Manual)
