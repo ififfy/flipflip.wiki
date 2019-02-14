@@ -19,7 +19,7 @@ _Note: Some of these features (3 & 7) will be disabled until they are relevant_
 5. Scene Generator (bold border)
 6. Sort Scenes (Alphabetically ↕️, by Date Added ↕️, by Type)
 7. Open Random Scene
-8. [Import Scene](#8-scene-export-import)
+8. [Import Scene](#8-exportimport-scenes)
 9. [FlipFlip Config](#9-flipflip-config)
 
 ## 1. Scenes
@@ -39,7 +39,7 @@ The most important part of any Scene is its **Sources**. This is simply a list o
 * To delete a source, click the ❌.
 * To clear _all_ sources in a scene, click "- Remove All" and confirm.
 
-For information about adding from the Library, see the [Library section](#importing-library-sources-in-scene) section below. For information about exporting/importing a Scene, see the [Export/Import](#8-scene-export-import) section below.
+For information about adding from the Library, see the [Library section](#importing-library-sources-in-scene) section below. For information about exporting/importing a Scene, see the [Export/Import](#8-exportimport-scenes) section below.
 
 #### Local Directory
 The simplest way to use FlipFlip is to click "+ Add local files" and pick a directory on your computer that contains images. FlipFlip will search the entire directory, including subfolders, each time you click "Play".
@@ -181,3 +181,16 @@ Any changes to Timing/Effects/etc. here will be persisted between generated scen
 Once you have generated a scene, you can click the "Previous Scene" button on the tag weights screen to go back to the last scene generated (and not generate new sources).
 
 ## 8. Export/Import Scenes
+FlipFlip makes it easy to share your Scenes with others!
+
+NOTE: _Due to the nature of FlipFlip scenes, we don't recommend you try and export/import scenes with local directories. This will technically work, but the exporter/importer would have to have the same file paths (or will have to modify them manually)._
+
+Any exported generators will be imported as regular scenes.
+
+### Export
+To export, click the Scene you want to export and click the "Export Scene" button in the top left. You will be prompted to save a file. This file is just a long line of text which holds the data about your Scene's configuration. You can also just post this text online for someone to import with (you don't have to share the file directly).
+
+### Import
+To import, click the Import arrow (8) on the home page. You will be prompted to select a file to import from. If you have a json export file, simply select it and your Scene will import. If you got a line of text from someone, paste it into a file and save it. Then pick that file during the import.
+
+## 9. FlipFlip Config
