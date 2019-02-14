@@ -11,17 +11,15 @@ Right-click the app and pick "Open". Click through all the dumb prompts until it
 # Getting Started
 When you first open FlipFlip, you should see a screen like this:
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/flipflip_home_numbered.png)
-_Note: Some of these features will be disabled until they are relevant_
+_Note: Some of these features (3 & 7) will be disabled until they are relevant_
 
-## 1. Your first Scene
+## 1. Adding Scenes
 
-A _scene_ is a collection of settings: which images to show, what timing to use, what effects, and more.
+A **Scene** is the main component of FlipFlip. Each Scene consists of collection of slideshow settings: which images to show, what timing to use, what effects, and more.
 
-Click "Add Scene" on the main screen.
+To create your first Scene, click "+ Add Scene" (1).
 
-![](https://github.com/ififfy/flipflip/raw/master/doc_images/scene_details.png)
-
-# Scenes
+### Scenes
 
 The interface for editing a scene looks like this:
 
