@@ -192,6 +192,32 @@ To export, click the Scene you want to export and click the "Export Scene" butto
 To import, click the Import arrow (8) on the home page. You will be prompted to select a file to import from. If you have a json export file, simply select it and your Scene will import. If you got a line of text from someone, paste it into a file and save it. Then pick that file during the import.
 
 ## 9. FlipFlip Config
-FlipFlip now allows you to configure default Scene effects and more! To access the Config page, click the little gear icon (9) on the home page
+FlipFlip now allows you to configure default Scene effects and more! To access the Config page, click the little gear icon (9) on the home page.
+
+When you are done making changes to the Config, click "Apply" or "OK". Settings will only be saved if they are valid.
 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/config.png)
+
+### Timing/Effects/Images/Text
+Configure default settings for each scene just like you would in the scene itself. These preferences will be applied whenever you create a new Scene (or Generator)
+
+### Caching
+These settings control the caching abilities of FlipFlip. By default, FlipFlip caches 500MB of images in the `appData` directory. However, you can customize the caching dir and max size by changing values here. Turning caching off will prevent FlipFlip from reading from or writing to the cache.
+
+### API Keys
+These settings control how remote sources are used.
+
+#### Tumblr
+By default, Tumblr API keys are provided. However, if you are experiencing 429 responses from Tumblr, you may replace these with your own API keys to improve performance.
+
+#### Reddit
+In order to use Reddit subreddits as sources, you must first active FlipFlip with your account. You should only ever have to do this once.
+
+FlipFlip only requests read access from your account. We do not access, collect, or store any account data.
+
+* Click "Activate FlipFlip with Reddit"
+* Click "OK" on the confirmation dialog
+* You will be directed to Reddit.com in your browser
+* Click "Allow" to give FlipFlip read permission
+* Go back to FlipFlip
+* You should see a Success! message
