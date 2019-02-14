@@ -14,11 +14,11 @@ _Note: Some of these features (3 & 7) will be disabled until they are relevant_
 
 1. [Add Scene](#1-scenes)
 2. [Library](#2-library)
-3. [Add Scene Generator](#3-scene-generators)
+3. [Add Scene Generator](#3-scene-generators) (Appears when Library has at least 1 Source and 1 Tag)
 4. Scenes (Drag'n'drop to manually order)
 5. Scene Generator (bold border)
 6. Sort Scenes (Alphabetically ↕️, by Date Added ↕️, by Type)
-7. Open Random Scene
+7. Open Random Scene (Appears when at least 2 Scenes exist)
 8. [Import Scene](#8-exportimport-scenes)
 9. [FlipFlip Config](#9-flipflip-config)
 
