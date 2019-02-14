@@ -110,6 +110,6 @@ Timing, Effect, Audio, and Text options can also be changed while playing a slid
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/player_options.png)
 
 ## Image Info
-While a scene is playing, you can right click on an image to get its URL. In addition, there are options to copy this URL or Open it (will use your system's default app for opening that type of link). If the URL is for a local file, you are given options to view it in Explorer/Finder or delete it from the system (handy for pruning images you don't want in FlipFlip)
+While a scene is playing, you can right click on an image to get more information about it. The image's source and individual URL are always shown (click to copy to the clipboard). You can also choose to open the source or image directly (will use your system's default app for opening that type of link). If the URL is for a local file, you are given options to view it in Explorer/Finder or delete it from the system (handy for pruning images you don't want in FlipFlip).
 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/image_context_menu.png)
