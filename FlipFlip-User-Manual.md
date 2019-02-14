@@ -8,14 +8,12 @@ Download the latest release from here: https://github.com/ififfy/flipflip/releas
 ##### Mac-specific notes
 Right-click the app and pick "Open". Click through all the dumb prompts until it opens.
 
-
 # Getting Started
-
 When you first open FlipFlip, you should see a screen like this:
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/flipflip_home_numbered.png)
+_Note: Some of these features will be disabled until they are relevant_
 
-
-## Your first scene
+## 1. Your first Scene
 
 A _scene_ is a collection of settings: which images to show, what timing to use, what effects, and more.
 
