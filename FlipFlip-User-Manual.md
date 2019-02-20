@@ -127,9 +127,9 @@ From this screen, we can add, remove, and re-order our tags.
 * To add a new tag click "+ Add" and then type the name of the tag
 * To edit a tag, click on the tag and edit the name
 * To remove tags, click "- Remove Tags" and click the tags you wish to delete. When done click "Done" or "Back"
-* To manually re-order tags, simply drag'n'drop them. (This is the order which they will appear in the [Tagging interface](#tagging-a-source))
+* To manually re-order tags, simply drag'n'drop them. (This is the order which they will appear everywhere else)
 
-When you are done managing tags, click "Back" to return to the Library
+When you are done managing tags, click "Apply" or "OK" to save your changes.
 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/manage_tags.png)
 
