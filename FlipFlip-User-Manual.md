@@ -153,6 +153,7 @@ To import Library sources into a Scene click the "+ Add From Library" button fro
 Once you have at least 1 source and 1 tag in the Library, you can click "+ Add Scene Generator" on the Home page to make a new Generator.
 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/generator.gif)
+
 When you return to the Home page, you will see your new Generator in the list of Scenes (4), however, Generators are distinguished with a **bold** border (5).
 
 ### Weighting Tags
@@ -206,10 +207,21 @@ These settings control how remote sources are used.
 #### Tumblr
 By default, Tumblr API keys are provided. However, if you are experiencing 429 responses from Tumblr, you may replace these with your own API keys to improve performance.
 
-#### Reddit
-In order to use Reddit subreddits as sources, you must first active FlipFlip with your account. You should only ever have to do this once.
+In order to import your Tumblr Following, you must first activate FlipFlip with your account. You should only ever have to do this once.
 
-FlipFlip only requests read access from your account. We do not access, collect, or store any account data.
+Tumblr has no Read-Only mode, so read AND write access are requested. FlipFlip does not store any user information or make any changes to your account.
+
+* Click "Activate FlipFlip with Tumblr"
+* Click "OK" on the confirmation dialog
+* You will be directed to Tumblr.com in your browser
+* Click "Allow" to give FlipFlip read permission
+* Go back to FlipFlip
+* You should see a Success! message
+
+#### Reddit
+In order to use Reddit Subreddits/Users as sources or import your Subscriptions, you must first active FlipFlip with your account. You should only ever have to do this once.
+
+FlipFlip does not store any user information or make any changes to your account.
 
 * Click "Activate FlipFlip with Reddit"
 * Click "OK" on the confirmation dialog
@@ -217,3 +229,15 @@ FlipFlip only requests read access from your account. We do not access, collect,
 * Click "Allow" to give FlipFlip read permission
 * Go back to FlipFlip
 * You should see a Success! message
+
+### Backup
+Backup your FlipFlip data or restore from a previous backup.
+
+#### Backup Data
+This creates a backup with all your current FlipFlip data (config, library, scenes, etc.)
+
+#### Restore Backup
+A dialog will appear with a list the your FlipFlip backups (by date/time). Select the backup you wish to restore and click "Confirm"
+
+#### Clear Backups
+Backups might build up over time. Click "Clear Backups" to delete all but the most recent backup.
