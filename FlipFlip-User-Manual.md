@@ -70,6 +70,9 @@ When showing a new image, fade it in slowly instead of blinking it in quickly.
 #### Background
 Choose either a blurred background, or a solid color of your choosing.
 
+#### Strobe
+Choose a strobe color and timing.
+
 #### Zoom/Translate
 Images can zoom in, out, or not at all. The duration of the zoom is configurable. If images appear to zoom too quickly, simply make the zoom length longer. Images can also be translated horizontally and vertically to create custom Ken Burns effects.
 
