@@ -120,7 +120,7 @@ To access the Library just click "Library" (2) on the home page.
 Sources are added to the Library and sorted just like in [a Scene](#sources). 
 
 ### Tagging Sources
-The main power behind the Library (and driving force of [Scene Generators](#3-scene-generators)) is the tagging system. Currently, **Tags** are displayed in the order they were added to each source. They can be manually re-ordered on each source by drag'n'drop.
+The main power behind the Library (and driving force of [Scene Generators](#3-scene-generators)) is the tagging system.
 
 The first step is to add some tags. Click "Manage Tags" in the top right.
 
@@ -152,7 +152,7 @@ To import Library sources into a Scene click the "+ Add From Library" button fro
 
 Once you have at least 1 source and 1 tag in the Library, you can click "+ Add Scene Generator" on the Home page to make a new Generator.
 
-![](https://github.com/ififfy/flipflip/raw/master/doc_images/generator.png)
+![](https://github.com/ififfy/flipflip/raw/master/doc_images/generator.gif)
 When you return to the Home page, you will see your new Generator in the list of Scenes (4), however, Generators are distinguished with a **bold** border (5).
 
 ### Weighting Tags
