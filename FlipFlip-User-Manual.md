@@ -22,7 +22,7 @@ To create a Scene, click "+ Add Scene" (1). You will be brought to the Scene Det
 When you return to the Home page, you will see your new scene in the list of Scenes (4).
 
 ### Sources
-The most important part of any Scene is its **Sources**. This is simply a list of all the places FlipFlip will find images to show. FlipFlip supports sources from (1) Local Directories, (2) A text document with a list of image URLs, or (3) one of the [currently supported remote sources](https://github.com/ififfy/flipflip/wiki#currently-supported-remote-sources).
+The most important part of any Scene is its **Sources**. This is simply a list of all the places FlipFlip will find images to show. FlipFlip supports sources from (1) Local Directories, (2) A text document with a list of image URLs, or (3) one of the [currently supported remote sources](#currently-supported-remote-sources).
 
 * Sources can be ordered Alphabetically (either their full URL or their parsed name), by Date Added, or by Type.
 * Sources can also be manually ordered by drag'n'dropping them.
