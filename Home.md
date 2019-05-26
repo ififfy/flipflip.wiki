@@ -9,7 +9,7 @@ Right-click the app and pick "Open". Click through all the dumb prompts until it
 
 # [>> User manual <<](https://github.com/ififfy/flipflip/wiki/FlipFlip-User-Manual)
 
-# Currently Supported Remote Sources (v2.1.0)
+# Currently Supported Remote Sources
 
 * Tumblr Blog
 * Reddit Subreddits/Users
