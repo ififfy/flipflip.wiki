@@ -22,9 +22,9 @@ To create a Scene, click "+ Add Scene" (1). You will be brought to the Scene Det
 When you return to the Home page, you will see your new scene in the list of Scenes (4).
 
 ### Sources
-The most important part of any Scene is its **Sources**. This is simply a list of all the places FlipFlip will find images to show. Currently, FlipFlip supports the following sources: Local Directory, Image List (text file), Tumblr Blog, Reddit Subreddit.
+The most important part of any Scene is its **Sources**. This is simply a list of all the places FlipFlip will find images to show. FlipFlip supports sources from (1) Local Directories, (2) A text document with a list of image URLs, or (3) one of the [currently supported remote sources](https://github.com/ififfy/flipflip/wiki#currently-supported-remote-sources).
 
-* Sources can be ordered Alphabetically, by Date Added, or by Type.
+* Sources can be ordered Alphabetically (either their full URL or their parsed name), by Date Added, or by Type.
 * Sources can also be manually ordered by drag'n'dropping them.
 * To edit a source, click the ✏️ and then make your desired changes. _Note: Blank and duplicate sources will be automatically removed_
 * To delete a source, click the ❌.
@@ -46,10 +46,21 @@ Then you can either save that file to your computer, or uploaded it to a text fi
 
 Once you've created this file, click "+ Add URL". Simply type or paste the path to your text file (remote or local).
 
-#### Tumblr Blog
+#### Currently Supported Remote Sources
+
+* Tumblr Blog
+* Reddit Subreddits/Users
+* ImageFap Gallery/Organizer
+* Sex.com Gallery/User
+* Imgur Album
+* Twitter Profile
+* DeviantArt User
+* Instagram Profile
+
+##### Tumblr Blog
 Click "+ Add URL" and type or paste the URL to a Tumblr blog (e.g. `http://<blog_name>.tumblr.com`).
 
-#### Reddit Subreddit/User
+##### Reddit Subreddit/User
 Click "+ Add URL" and type or paste the URL to a Reddit subreddit (e.g. `http://www.reddit.com/r/<subreddit>`, `http://www.reddit.com/u/<user>`).
 
 #### Secret: Gooninator Import
