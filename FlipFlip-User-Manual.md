@@ -104,7 +104,7 @@ Click "Font Options" to customize caption font typeface, size, and color. Captio
 After you have added at least 1 source and configured your chosen effects, click "Play" to start the show!
 
 #### Scene Loading
-While a Scene (or it's overlay) is loading, a progress indicator will display showing the current source being loaded and the progress so far. If a Scene finishes loading before its overlay, you will see a separate overlay loading indicator as well. When both the Scene and overlay have loaded, the slideshow will begin
+While a Scene (or it's overlay) is loading, a progress indicator will display showing the current source being loaded and the progress so far. If a Scene finishes loading before its overlay, you will see a separate overlay loading indicator as well. When both the Scene and overlay have loaded, the slideshow will begin. To avoid lag and janky playback, it's recommended to let loading finish. But if you want to start early anyway, click "Start Now" when it appears.
 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/scene_loading.png)
 
