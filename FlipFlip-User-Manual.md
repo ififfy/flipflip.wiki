@@ -208,6 +208,9 @@ When you are done making changes to the Config, click "Apply" or "OK". Settings 
 ### Timing/Effects/Images/Text
 Configure default settings for each Scene just like you would in the Scene itself. These preferences will be applied whenever you create a new Scene (or Generator)
 
+### Player
+These scenes control various player options. Min Image Size is the minimum number of pixels each dimension of an image must be (default: 200 - image must be larger than 200x200). Max in Memory is the maximum number of images to queue up for rendering. Max in History is the maximum number of images to keep in history. Both of these lists are cleared when the slideshow is stopped. Be cautious increasing the Max Loading at Once as this will degrade performance. Likewise, lowering this number may improve performance.
+
 ### Caching
 These settings control the caching abilities of FlipFlip. By default, FlipFlip caches 500MB of images in the `appData` directory. However, you can customize the caching dir and max size by changing values here. Turning caching off will prevent FlipFlip from reading from or writing to the cache.
 
