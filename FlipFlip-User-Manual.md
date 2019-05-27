@@ -57,12 +57,6 @@ Once you've created this file, click "+ Add URL". Simply type or paste the path 
 * DeviantArt User
 * Instagram Profile
 
-##### Tumblr Blog
-Click "+ Add URL" and type or paste the URL to a Tumblr blog (e.g. `http://<blog_name>.tumblr.com`).
-
-##### Reddit Subreddit/User
-Click "+ Add URL" and type or paste the URL to a Reddit subreddit (e.g. `http://www.reddit.com/r/<subreddit>`, `http://www.reddit.com/u/<user>`).
-
 #### Secret: Gooninator Import
 If you have some saved links from the beloved, retired web app Gooninator, you can import them into FlipFlip either as Tumblr blogs (as they were before) or as local directories (to use your backups).
 
