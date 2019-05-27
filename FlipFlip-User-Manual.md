@@ -76,13 +76,16 @@ When showing a new image, fade it in slowly instead of blinking it in quickly.
 Choose either a blurred background, or a solid color of your choosing.
 
 #### Strobe
-Choose a strobe color and timing.
+Choose a strobe color and timing. You can also choose whether to strobe the overlay or just the main Scene.
 
 #### Zoom/Translate
 Images can zoom in, out, or not at all. The duration of the zoom is configurable. If images appear to zoom too quickly, simply make the zoom length longer. Images can also be translated horizontally and vertically to create custom Ken Burns effects.
 
 #### Overlay
 You can overlay the images from another Scene on top of the Scene you're in. If you have a Scene showing photos of puppies, and another Scene with photos of kittens, you can show the kittens over the puppies at (for example) 50% transparency. Audio and text from overlay Scenes is ignored; only images are used.
+
+#### Next Scene
+Select another scene to transition to after N seconds has passed. This scene will pre-load in the background and start after the configured time has passed. Effects, audio, text, etc. will also change as configured.
 
 ### Images
 Instead of all images, you can choose to display only animated gifs or only still images. In addition, the "Play Full GIF animations" option will prevent the slideshow from continuing until the entire gif animation has played (Note: If your timing delay is _longer_ than the gif animation, it will loop until that delay is reached)
