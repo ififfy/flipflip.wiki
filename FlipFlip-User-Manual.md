@@ -5,7 +5,7 @@ _Note: Some of these features (3 & 7) will be disabled until they are relevant_
 
 1. [Add Scene](#1-scenes)
 2. [Library](#2-library)
-3. [Add Scene Generator](#3-scene-generators) (Enables when Library has at least 1 Source and 1 Tag)
+3. [Add Scene Generator](#3-scene-generators)
 4. Scenes (Drag'n'drop to manually order)
 5. Scene Generator (bold border)
 6. Sort Scenes (Alphabetically ↕️, by Date Added ↕️, by Type)
@@ -150,6 +150,9 @@ To tag a source in the Library, click the name of the source. This will start a 
 
 #### Filtering
 To assist in search and management, a tag filter has been implemented. This will appear once you have at least 1 tagged source. To use it, just click on the drop down and choose the tags you would like to filter by. Alternatively, select `<Untagged>` to see all of your sources with no tags.
+
+#### Mark Offline
+As your Library grows, it's possible some sources will become unavailable. To aid in detecting this, click "Mark Offline" to check your sources. When this process completes, unavailable sources will be marked in red.
 
 ### Importing Library Sources in Scene
 To import Library sources into a Scene click the "+ Add From Library" button from the scene detail page. This will bring you to a view of your Library with checkboxes next to each source. You can filter and sort this list to assist with locating sources. After you are done selecting the sources you want, click "Import Selected". Your selected sources will now appear in the scene.
