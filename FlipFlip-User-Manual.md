@@ -157,7 +157,7 @@ To import Library sources into a Scene click the "+ Add From Library" button fro
 ## 3. Scene Generators
 **Scene Generators** are a special kind of Scene that uses weighted tags and scenes to generate a randomly selected list of sources from the Library.
 
-Once you have at least 1 source and 1 tag in the Library, you can click "+ Add Scene Generator" on the Home page to make a new Generator.
+Once you have at least 1 Scene _or_ at least 1 source and 1 tag in the Library, you can click "+ Add Scene Generator" on the Home page to make a new Generator.
 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/generator.gif)
 
