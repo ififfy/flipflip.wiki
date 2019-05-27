@@ -155,7 +155,7 @@ To assist in search and management, a tag filter has been implemented. This will
 To import Library sources into a Scene click the "+ Add From Library" button from the scene detail page. This will bring you to a view of your Library with checkboxes next to each source. You can filter and sort this list to assist with locating sources. After you are done selecting the sources you want, click "Import Selected". Your selected sources will now appear in the scene.
 
 ## 3. Scene Generators
-**Scene Generators** are a special kind of Scene that uses weighted tags to generate a randomly selected list of sources from the Library.
+**Scene Generators** are a special kind of Scene that uses weighted tags and scenes to generate a randomly selected list of sources from the Library.
 
 Once you have at least 1 source and 1 tag in the Library, you can click "+ Add Scene Generator" on the Home page to make a new Generator.
 
@@ -163,8 +163,8 @@ Once you have at least 1 source and 1 tag in the Library, you can click "+ Add S
 
 When you return to the Home page, you will see your new Generator in the list of Scenes (4), however, Generators are distinguished with a **bold** border (5).
 
-### Weighting Tags
-Each tag can be weighted in 1 of 3 ways:
+### Weighting
+Tags can be weighted in 1 of 3 ways:
 
 #### Weight
 This will be the most commonly used option. The weight value (modified with the slider) acts as a ratio for each tag in relation to other tag weights. _Weight is **not** the same as percentage_. The calculated percentage is shown next to the weight to help make results clear.
@@ -177,8 +177,11 @@ This weight means that all sources _must have_ this tag.
 #### Exclude
 This weight means that all sources _must **not** have_ this tag.
 
+#### Scenes
+Scenes can _only_ be weighted (not required/excluded). Other required/excluded tags have no effect on sources from scenes.
+
 ### Generate Scene
-Once you have weighted each tag to your preference, click "Generate Scene". This will use the tags weights you set up to generate a random selection of sources for your Scene. The default max number of sources is 300, but you can lower or raise this to meet your needs.
+Once you have weighted each tag/scene to your preference, click "Generate Scene". This will use the tag & scene weights you set up to generate a random selection of sources for your Scene. The default max number of sources is 200, but you can lower or raise this to meet your needs.
 
 Any changes to Timing/Effects/etc. here will be persisted between generated Scenes (using this Generator). The only thing that gets overridden when you click "Generate Scene" is the list of sources. If you are particularly fond of a generated Scene, you can click "Save as New Scene" to save these sources as their own stand-alone Scene.
 
