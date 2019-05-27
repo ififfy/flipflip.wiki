@@ -1,6 +1,6 @@
-Many dedicated FlipFlip users like to flash big words on top of their slideshows for some reason. This feature is driven by _caption scripts_ that say what to display, when, and how it looks.
+Many dedicated FlipFlip users like to flash big words on top of their slideshows. This feature is driven by _caption scripts_ that say what to display, when, and how it looks.
 
-**All times are in milliseconds.**
+**All times are in milliseconds unless otherwise specified.**
 
 Here's a small example showing the basics:
 
@@ -32,6 +32,10 @@ Show big text for 2 seconds, then wait 1.2 seconds.
 
 For each bit of text between the slashes, show that text for 0.2 seconds, then wait 0.08 seconds. When they are all done, wait 1.2 seconds.
 
+## `count <START> <END>`
+
+Count from START to END (START and END are whole numbers). Display each number for 0.6 seconds, wait 0.4 seconds. When they are all done, wait 1.2 seconds.
+
 ## `wait <MILLISECONDS>`
 
 ## Changing how long things are shown for
@@ -39,10 +43,14 @@ For each bit of text between the slashes, show that text for 0.2 seconds, then w
 You can change all of the time values for how long each thing is shown, and how long the program waits afterward with these commands:
 
 ```
+setBlinkDuration <MILLISECONDS>
 setBlinkDelay <MILLISECONDS>
 setBlinkGroupDelay <MILLISECONDS>
 setCaptionDuration <MILLISECONDS>
 setCaptionDelay <MILLISECONDS>
+setCountDuration <MILLISECONDS>
+setCountDelay <MILLISECONDS>
+setCountGroupDelay <MILLISECONDS>
 ```
 
 ## Random phrases: `storePhrase` and `$RANDOM_PHRASE`
