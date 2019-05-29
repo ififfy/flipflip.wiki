@@ -70,7 +70,7 @@ Due to high traffic, Tumblr throttles FlipFlip's use. A number of keys have been
 1. Click Register
 1. Copy the "OAuth Consumer Key" into the FlipFlip Config
 1. Click "Show secret key" and copy the secret into the FlipFlip Config
-1. Click "Authorize FlipFlip on Tumblr"
+1. Return to FlipFlip and click "Authorize FlipFlip on Tumblr"
 1. Click "Allow" when the prompt appears in your browser
 1. Return to FlipFlip and you should see a confirmation!
 
