@@ -63,6 +63,7 @@ Due to high traffic, Tumblr throttles FlipFlip's use. A number of keys have been
 1. Login to Tumblr
 1. Go to https://www.tumblr.com/oauth/apps
 1. Click "+ Register Application"
+
   * Application Name: **FlipFlip**
   * Application Website: **https://github.com/ififfy/flipflip**
   * Application Description: **FlipFlip**
