@@ -63,10 +63,10 @@ Due to high traffic, Tumblr throttles FlipFlip's use. A number of keys have been
 1. Login to Tumblr
 1. Go to https://www.tumblr.com/oauth/apps
 1. Click "+ Register Application"
-  * Application Name: **<Whatever You Want>**
-  * Application Website: **https://github.com/ififfy/flipflip**
-  * Application Description: **<Whatever You Want>**
-  * Default callback URL: **https://github.com/ififfy/flipflip**
+1*. Application Name: **<Whatever You Want>**
+1*. Application Website: **https://github.com/ififfy/flipflip**
+1*. Application Description: **<Whatever You Want>**
+1*. Default callback URL: **https://github.com/ififfy/flipflip**
 1. Click Register
 1. Copy the "OAuth Consumer Key" into the FlipFlip Config
 1. Click "Show secret key" and copy the secret into the FlipFlip Config
