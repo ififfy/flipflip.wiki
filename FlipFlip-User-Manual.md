@@ -57,6 +57,23 @@ Once you've created this file, click "+ Add URL". Simply type or paste the path 
 * DeviantArt User
 * Instagram Profile
 
+#### Configuring your own Tumblr API Keys
+Due to high traffic, Tumblr throttles FlipFlip's use. A number of keys have been provided, but we recommend configuring your own for seamless use. 
+
+1. Login to Tumblr
+1. Go to https://www.tumblr.com/oauth/apps
+1. Click "+ Register Application"
+  * Application Name: **<Whatever You Want>**
+  * Application Website: **https://github.com/ififfy/flipflip**
+  * Application Description: **<Whatever You Want>**
+  * Default callback URL: **https://github.com/ififfy/flipflip**
+1. Click Register
+1. Copy the "OAuth Consumer Key" into the FlipFlip Config
+1. Click "Show secret key" and copy the secret into the FlipFlip Config
+1. Click "Authorize FlipFlip on Tumblr"
+1. Click "Allow" when the prompt appears in your browser
+1. Return to FlipFlip and you should see a confirmation!
+
 #### Secret: Gooninator Import
 If you have some saved links from the beloved, retired web app Gooninator, you can import them into FlipFlip either as Tumblr blogs (as they were before) or as local directories (to use your backups).
 
