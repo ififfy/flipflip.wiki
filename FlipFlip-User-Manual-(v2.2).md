@@ -34,7 +34,7 @@ The most important part of any Scene is its **Sources**. This is simply a list o
 For information about adding from the Library, see the [Library section](#importing-library-sources-in-scene) section below. For information about exporting/importing a Scene, see the [Export/Import](#8-exportimport-library-and-scenes) section below.
 
 #### Local Directory
-The simplest way to use FlipFlip is to click "+ Add local files" and pick a directory on your computer that contains images. FlipFlip will search the entire directory, including subfolders, each time you click "Play".
+The simplest way to use FlipFlip is to click "+ Add local files" and pick a directory on your computer that contains images. FlipFlip will search the entire directory, including subfolders.
 
 #### Image List
 If you want to load images from the web, you'll need to create a text file containing one URL per line, like this:
