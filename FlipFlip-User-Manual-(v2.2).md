@@ -100,7 +100,7 @@ This section controls image movement.
 * Choose zoom on/off. Control start/end scale.
 * Choose move horizontally left/right (or none). Control distance (%).
 * Choose move vertically up/down (or none). Control distance (%).
-* Control zoom/move time.
+* Control zoom/move time (ms).
 
 ### Strobe
 This section controls the strobe effect.
@@ -134,7 +134,7 @@ This section controls the caption program.
 [How to create caption scripts](https://github.com/ififfy/flipflip/wiki/Caption-script-format)
 
 ### Playing Your Scene
-After you have added at least 1 source and configured your chosen effects, click the play button to start the show!
+After you have added at least 1 source and configured your chosen effects, click the "Play" button ( <img src="https://github.com/ififfy/flipflip/raw/master/src/renderer/icons/play.svg" alt="Play" width="20" height="20"> ) to start the show!
 
 #### Scene Loading
 While a Scene (or its overlay) is loading, a progress indicator will display showing the current source being loaded and the progress so far. If a Scene finishes loading before its overlay, you will see a separate overlay loading indicator as well. When both the Scene and overlay have loaded, the slideshow will begin. To avoid lag and janky playback, it's recommended to let loading finish, but if you want to start early anyway, click "Start Now" when it appears.
@@ -202,7 +202,7 @@ Use the search bar to help find or filter the displayed sources. Tags appear wit
 As your Library grows, it's possible some sources will become unavailable. To aid in detecting this, click the "Mark Offline" button ( <img src="https://github.com/ififfy/flipflip/raw/master/src/renderer/icons/mark-offline.svg" alt="Mark Offline" width="20" height="20"> ) to check your sources. When this process completes, unavailable sources will be marked in red.
 
 #### Mark Sources
-Users may wish to visually highlight certain items. To do this, search/filter the displayed sources until they are the ones you wish to highlight, and then press "Alt+m". These sources will be colored green and will remain that way after the search/filter is cleared. This may be useful for keeping track of a set of sources you are working on (for instance new sources you are tagging).
+Users may wish to visually highlight certain items. To do this, search/filter the displayed sources until they are the ones you wish to highlight, and then press **Alt+M**. These sources will be colored green and will remain that way after the search/filter is cleared. This may be useful for keeping track of a set of sources you are working on (for instance new sources you are tagging).
 
 ### Importing Library Sources in Scene
 To import Library sources into a Scene click the "+ Add From Library" button from the scene detail page. This will bring you to a view of your Library with checkboxes next to each source. You can filter and sort this list to assist with locating sources. After you are done selecting the sources you want, click "Import Selected". Your selected sources will now appear in the scene.
