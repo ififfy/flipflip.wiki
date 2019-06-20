@@ -1,6 +1,6 @@
 # Getting Started
 When you first open FlipFlip, you should see a screen like this:
-![](https://github.com/ififfy/flipflip/raw/master/doc_images/flipflip_home_numbered.png)
+![](https://github.com/ififfy/flipflip/raw/master/doc_images/v2.2/flipflip_home_numbered.png)
 _Note: Some of these features (3 & 7) will be disabled until they are relevant_
 
 1. [Add Scene](#1-scenes)
@@ -18,7 +18,7 @@ A **Scene** is the main component of FlipFlip. Each Scene consists of collection
 
 To create a Scene, click "+ Add Scene" (1). You will be brought to the Scene Detail page. 
 
-![](https://github.com/ififfy/flipflip/raw/master/doc_images/scene_details.png)
+![](https://github.com/ififfy/flipflip/raw/master/doc_images/v2.2/scene_details.png)
 When you return to the Home page, you will see your new scene in the list of Scenes (4).
 
 ### Sources
@@ -79,67 +79,82 @@ If you have some saved links from the beloved, retired web app Gooninator, you c
 
 To access this tool, click in the "Sources" area and then press **Alt+P**. You should then see a popup appear. Paste the Gooninator URL, and select whether you'd like to import these sources as Tumblr blogs or Local directories. If you choose to import as local directories, you must also configure the directory where you kept your blog backups.
 
-![](https://github.com/ififfy/flipflip/raw/master/doc_images/gooninator_import_modal.png)
+![](https://github.com/ififfy/flipflip/raw/master/doc_images/v2.2/gooninator_import_modal.png)
 
-### Timing
-This section determines how long each image is displayed for. You can either type a custom constant value in milliseconds, or choose one of the "variable" options that transition between fast and slow speeds over time.
+### Scene Effects
+This section controls how the scene will play out.
+* Choose either a constant value (ms) or one of the "variable" options that transition between fast and slow speeds over time.
+* Choose a scene to overlay over this one (or none). Control overlay opacity.
+* Choose a scene to transition to after this one (or none). Control timing of next scene (sec).
 
-### Effects
+_The "Next Scene" will pre-load in the background and start after the configured time has passed. Effects, audio, text, etc. will also change as configured_
 
-#### Cross-fade
-When showing a new image, fade it in slowly instead of blinking it in quickly.
+### Image Effects
+This section controls the background and fade effects.
+* Choose either a blurred or solid color background.
+* Choose whether to cross-fade images. Control fade duration (ms).
 
-#### Background
-Choose either a blurred background, or a solid color of your choosing.
+### Zoom/Move
+This section controls image movement.
+* Choose zoom on/off. Control start/end scale.
+* Choose move horizontally left/right (or none). Control distance (%).
+* Choose move vertically up/down (or none). Control distance (%).
+* Control zoom/move time.
 
-#### Strobe
-Choose a strobe color and timing. You can also choose whether to strobe the overlay or just the main Scene.
-
-#### Zoom/Translate
-Images can zoom in, out, or not at all. The duration of the zoom is configurable. If images appear to zoom too quickly, simply make the zoom length longer. Images can also be translated horizontally and vertically to create custom Ken Burns effects.
-
-#### Overlay
-You can overlay the images from another Scene on top of the Scene you're in. If you have a Scene showing photos of puppies, and another Scene with photos of kittens, you can show the kittens over the puppies at (for example) 50% transparency. Audio and text from overlay Scenes is ignored; only images are used.
-
-#### Next Scene
-Select another scene to transition to after N seconds has passed. This scene will pre-load in the background and start after the configured time has passed. Effects, audio, text, etc. will also change as configured.
+### Strobe
+This section controls the strobe effect.
+* Choose strobe on/off. Control color, strobe time (ms).
+* Choose delay on/off. Control delay time (ms).
+* Control strobe layer. If at "Behind All", control opacity.
 
 ### Images
-Instead of all images, you can choose to display only animated gifs or only still images. In addition, the "Play Full GIF animations" option will prevent the slideshow from continuing until the entire gif animation has played (Note: If your timing delay is _longer_ than the gif animation, it will loop until that delay is reached)
+This section controls which images are displayed and in what order.
+* Choose to show all images, only gifs (animated only), or only stills.
+* Choose to play the full length of any animated gif.
+* Weight images by source or by image.
+  * Weighting by source means each source will be used an even amount (regardless of number of pictures).
+  * Weighting by image means each image will be used an even amount (regardless of source).
+* Choose to randomize playback.
+* Choose to show all images before looping.
 
 ### Audio
-If you choose a web-compatible audio file, it will be looped while the slideshow is playing. If you pause and unpause, the file will be resumed from where you left off.
+This section controls the scene's audio component.
+* Choose a web-compatible audio file. It will be looped while the slideshow is playing.
+  * If you pause and unpause, the file will be resumed from where you left off.
 
 ### Text
-Text can be displayed over the image slideshow. Text comes from text files on your computer or on the web. If the text is hosted on Hastebin, you can simply use the ID, but you could also use the raw URL.
-
-Click "Font Options" to customize caption font typeface, size, and color. Captions display in 3 types: `blink`, `caption`, and `captionBig`. You can customize the font for each of these separately.
+This section controls the caption program.
+* Choose a text file that follows the [caption script format]((https://github.com/ififfy/flipflip/wiki/Caption-script-format)).
+  * If the text is hosted on Hastebin, you can simply use the ID, but you could also use the raw URL.
+* Click "Font Options" to customize caption font typeface, size, and color. 
+  * Captions display in 4 types: `blink`, `caption`, `captionBig`, and 'count'.
+  * You can customize the font for each of these separately.
 
 [How to create caption scripts](https://github.com/ififfy/flipflip/wiki/Caption-script-format)
 
 ### Playing Your Scene
-After you have added at least 1 source and configured your chosen effects, click "Play" to start the show!
+After you have added at least 1 source and configured your chosen effects, click the play button to start the show!
 
 #### Scene Loading
-While a Scene (or it's overlay) is loading, a progress indicator will display showing the current source being loaded and the progress so far. If a Scene finishes loading before its overlay, you will see a separate overlay loading indicator as well. When both the Scene and overlay have loaded, the slideshow will begin. To avoid lag and janky playback, it's recommended to let loading finish. But if you want to start early anyway, click "Start Now" when it appears.
+While a Scene (or its overlay) is loading, a progress indicator will display showing the current source being loaded and the progress so far. If a Scene finishes loading before its overlay, you will see a separate overlay loading indicator as well. When both the Scene and overlay have loaded, the slideshow will begin. To avoid lag and janky playback, it's recommended to let loading finish, but if you want to start early anyway, click "Start Now" when it appears.
 
-![](https://github.com/ififfy/flipflip/raw/master/doc_images/scene_loading.png)
+![](https://github.com/ififfy/flipflip/raw/master/doc_images/v2.2/scene_loading.png)
 
 #### Playback Controls
-Timing, Effect, Audio, and Text options can also be changed while playing a slideshow by hovering over the sidebar on the left
+All scene options (except the image filter) can also be changed while playing a slideshow by hovering over the sidebar on the left.
 
-![](https://github.com/ififfy/flipflip/raw/master/doc_images/player_options.png)
+![](https://github.com/ififfy/flipflip/raw/master/doc_images/v2.2/player_options.png)
 
 #### Image Info
-While a Scene is playing, you can right click on an image to get more information about it. The image's source and individual URL are always shown (click to copy to the clipboard). You can also choose to open the source or image directly (will use your system's default app for opening that type of link). If the URL is for a local file, you are given options to view it in Explorer/Finder or delete it from the system (handy for pruning images you don't want in FlipFlip).
+While a Scene is playing, you can right click on an image to get more information about it. The image's source and individual URL are always shown (click to copy to the clipboard). You can also choose to open the source or image directly (will use your system's default app for opening that type of link). If the URL is for a local file, you are given options to view it in Explorer/Finder or delete it from the system (handy for pruning images you don't want in FlipFlip). If it is for a remote file and you have enabled caching, a link to the caching directory is also provided.
 
-![](https://github.com/ififfy/flipflip/raw/master/doc_images/image_context_menu.png)
+![](https://github.com/ififfy/flipflip/raw/master/doc_images/v2.2/image_context_menu.png)
 
 ## 2. Library
 The **Library** is a place for you to collect and manage all your sources. If you had previously used FlipFlip before v2.0, the Library will be automatically populated with all your Scenes' sources.
 To access the Library just click "Library" (2) on the home page.
 
-![](https://github.com/ififfy/flipflip/raw/master/doc_images/library.png)
+![](https://github.com/ififfy/flipflip/raw/master/doc_images/v2.2/library.png)
 
 ### Adding Sources
 Sources are added to the Library and sorted just like in [a Scene](#sources). 
@@ -147,7 +162,7 @@ Sources are added to the Library and sorted just like in [a Scene](#sources).
 ### Tagging Sources
 The main power behind the Library (and driving force of [Scene Generators](#3-scene-generators)) is the tagging system.
 
-The first step is to add some tags. Click "Manage Tags" in the top right.
+The first step is to add some tags. Click the "Manage Tags" button ( <img src="https://github.com/ififfy/flipflip/raw/master/src/renderer/icons/tag.svg" alt="Manage Tags" width="20" height="20"> ) in the top right.
 
 #### Manage Tags
 From this screen, we can add, remove, and re-order our tags.
@@ -158,12 +173,19 @@ From this screen, we can add, remove, and re-order our tags.
 * To manually re-order tags, simply drag'n'drop them. (This is the order which they will appear everywhere else)
 * When you are done managing tags, click "Apply" or "OK" to save your changes.
 
-![](https://github.com/ififfy/flipflip/raw/master/doc_images/manage_tags.png)
+![](https://github.com/ififfy/flipflip/raw/master/doc_images/v2.2/manage_tags.png)
 
 #### Tagging a Source
 To tag a source in the Library, click the name of the source. This will start a Scene with just that source. To modify the tags, hover towards the bottom of the screen and you will see your tags appear. Toggle tags on/off as desired by clicking on them. When you're done, click "Back" to return to the Library.
 
-![](https://github.com/ififfy/flipflip/raw/master/doc_images/tagging.png)
+![](https://github.com/ififfy/flipflip/raw/master/doc_images/v2.2/tagging.png)
+
+#### Batch Tagging
+To begin batch tagging, click the "Batch Tag" button ( <img src="https://github.com/ififfy/flipflip/raw/master/src/renderer/icons/batch.svg" alt="Manage Tags" width="20" height="20"> ) in the top right. This will provide a checkbox next to each visible source. Select the sources you would like to batch tag and click "Batch Tag Selection". You will be presented with a pop-up and a number of options.
+
+* Select tags and click "Overwrite" to force each selected scene to match those tags
+* Select tags and click "- Remove" to remove those tags from each selected scene.
+* Select tags and click "+ Add" to add those tags to each selected scene.
 
 #### Filtering
 To assist in search and management, a tag filter has been implemented. This will appear once you have at least 1 tagged source. To use it, just click on the drop down and choose the tags you would like to filter by. Alternatively, select `<Untagged>` to see all of your sources with no tags.
@@ -179,7 +201,7 @@ To import Library sources into a Scene click the "+ Add From Library" button fro
 
 Once you have at least 1 Scene _or_ at least 1 source and 1 tag in the Library, you can click "+ Add Scene Generator" on the Home page to make a new Generator.
 
-![](https://github.com/ififfy/flipflip/raw/master/doc_images/generator.gif)
+![](https://github.com/ififfy/flipflip/raw/master/doc_images/v2.2/generator.gif)
 
 When you return to the Home page, you will see your new Generator in the list of Scenes (4), however, Generators are distinguished with a **bold** border (5).
 
@@ -223,7 +245,7 @@ FlipFlip now allows you to configure default Scene effects and more! To access t
 
 When you are done making changes to the Config, click "Apply" or "OK". Settings will only be saved if they are valid.
 
-![](https://github.com/ififfy/flipflip/raw/master/doc_images/config.png)
+![](https://github.com/ififfy/flipflip/raw/master/doc_images/v2.2/config.png)
 
 ### Timing/Effects/Images/Text
 Configure default settings for each Scene just like you would in the Scene itself. These preferences will be applied whenever you create a new Scene (or Generator)
