@@ -37,7 +37,7 @@ For information about adding from the Library, see the [Library section](#import
 The simplest way to use FlipFlip is to click "+ Add local files" and pick a directory on your computer that contains images. FlipFlip will search the entire directory, including subfolders.
 
 #### Image List
-If you want to load images from the web, you'll need to create a text file containing one URL per line, like this:
+If you want to load specific images from the web, you can create a text file containing one URL per line, like this:
 ```
 https://cdn-images-1.medium.com/max/2000/0*vnYtP9N80SQ0pOOD.png
 https://cdn-images-1.medium.com/max/2000/0*P1UL5C8Lkyq7wd5P.png
