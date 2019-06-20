@@ -181,17 +181,27 @@ To tag a source in the Library, click the name of the source. This will start a 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/v2.2/tagging.png)
 
 #### Batch Tagging
-To begin batch tagging, click the "Batch Tag" button ( <img src="https://github.com/ififfy/flipflip/raw/master/src/renderer/icons/batch.svg" alt="Manage Tags" width="20" height="20"> ) in the top right. This will provide a checkbox next to each visible source. Select the sources you would like to batch tag and click "Batch Tag Selection". You will be presented with a pop-up and a number of options.
+To begin batch tagging, click the "Batch Tag" button ( <img src="https://github.com/ififfy/flipflip/raw/master/src/renderer/icons/batch.svg" alt="Batch Tag" width="20" height="20"> ) in the top right. This will provide a checkbox next to each visible source. Select the sources you would like to batch tag and click "Batch Tag Selection". You will be presented with a pop-up and a number of options.
 
 * Select tags and click "Overwrite" to force each selected scene to match those tags
 * Select tags and click "- Remove" to remove those tags from each selected scene.
 * Select tags and click "+ Add" to add those tags to each selected scene.
 
-#### Filtering
-To assist in search and management, a tag filter has been implemented. This will appear once you have at least 1 tagged source. To use it, just click on the drop down and choose the tags you would like to filter by. Alternatively, select `<Untagged>` to see all of your sources with no tags.
+#### Search/Filter
+Use the search bar to help find or filter the displayed sources. Tags appear with a number indicating how many of the displayed sources have that tag.
+
+* Click on the search bar and select a tag, "<Offline>", or "<Untagged>".
+  * Start typing to find a particular tag.
+  * <Offline> shows only sources that have been determined to be offline by [Mark Offline](#mark-offline).
+  * <Untagged> shows only sources which have no tags.
+* Type any term and press "Enter" or "Search for <>" to search. This is not case sensitive.
+* Type "-" and then any term or filter to _exclude_ those sources.
 
 #### Mark Offline
-As your Library grows, it's possible some sources will become unavailable. To aid in detecting this, click "Mark Offline" to check your sources. When this process completes, unavailable sources will be marked in red.
+As your Library grows, it's possible some sources will become unavailable. To aid in detecting this, click the "Mark Offline" button ( <img src="https://github.com/ififfy/flipflip/raw/master/src/renderer/icons/mark-offline.svg" alt="Mark Offline" width="20" height="20"> ) to check your sources. When this process completes, unavailable sources will be marked in red.
+
+#### Mark Sources
+Users may wish to visually highlight certain items. To do this, search/filter the displayed sources until they are the ones you wish to highlight, and then press "Alt+m". These sources will be colored green and will remain that way after the search/filter is cleared. This may be useful for keeping track of a set of sources you are working on (for instance new sources you are tagging).
 
 ### Importing Library Sources in Scene
 To import Library sources into a Scene click the "+ Add From Library" button from the scene detail page. This will bring you to a view of your Library with checkboxes next to each source. You can filter and sort this list to assist with locating sources. After you are done selecting the sources you want, click "Import Selected". Your selected sources will now appear in the scene.
@@ -229,29 +239,33 @@ Any changes to Timing/Effects/etc. here will be persisted between generated Scen
 
 Once you have generated a Scene, you can click the "Previous Scene" button on the tag weights screen to go back to the last Scene generated (and not generate new sources).
 
-## 8. Export/Import Scenes
-FlipFlip makes it easy to share your Scenes with others!
+## 8. Export/Import Library and Scenes
+FlipFlip makes it easy to share your Library or Scenes with others!
+
+### Export
+Users may wish to export their Library to share with others. To do this, click the "Export" button ( <img src="https://github.com/ififfy/flipflip/raw/master/src/renderer/icons/export.svg" alt="Export" width="20" height="20"> ) in the top Left of the Library. Simply save the json file and share it as you'd like, or keep it as a backup. This file is just a long line of text which holds the data about your Scene's configuration. You can also just post this text online for someone to import with (you don't have to share the file directly).
+
+To export a Scene, click the Scene you want to export and click the "Export Scene" button ( <img src="https://github.com/ififfy/flipflip/raw/master/src/renderer/icons/export.svg" alt="Export" width="20" height="20"> ) in the top left. Save the file and share just like the Library.
 
 NOTE: _Due to the nature of FlipFlip scenes, we don't recommend you try and export/import Scenes with local directories. This will technically work, but the exporter/importer would have to have the same file paths (or will have to modify them manually). In addition, any exported Generators will be imported as regular Scenes._
 
-### Export
-To export, click the Scene you want to export and click the "Export Scene" button in the top left. You will be prompted to save a file. This file is just a long line of text which holds the data about your Scene's configuration. You can also just post this text online for someone to import with (you don't have to share the file directly).
-
 ### Import
-To import, click the Import arrow (8) on the Home page. You will be prompted to select a file to import from. If you have a `.json` export file, simply select it and your Scene will import. If you got a line of text from someone, paste it into a file and save it. Then pick that file during the import.
+To Import a Library, click the "Import" button ( <img src="https://github.com/ififfy/flipflip/raw/master/src/renderer/icons/import.svg" alt="Import" width="20" height="20"> ) and select the library .json file you'd like to import. Sources you already have will not be duplicated. However, if the imported Library has tags for that source and you do not, the tags will be imported. The tags for any new items will be created and added.
+
+To import as Scene, click the Import arrow (8) on the Home page. You will be prompted to select a file to import from. If you have a `.json` export file, simply select it and your Scene will import. If you got a line of text from someone, paste it into a file and save it. Then pick that file during the import.
 
 ## 9. FlipFlip Config
-FlipFlip now allows you to configure default Scene effects and more! To access the Config page, click the little gear icon (9) on the Home page.
+FlipFlip allows you to configure default Scene effects and more! To access the Config page, click the little gear icon (9) on the Home page.
 
 When you are done making changes to the Config, click "Apply" or "OK". Settings will only be saved if they are valid.
 
 ![](https://github.com/ififfy/flipflip/raw/master/doc_images/v2.2/config.png)
 
-### Timing/Effects/Images/Text
-Configure default settings for each Scene just like you would in the Scene itself. These preferences will be applied whenever you create a new Scene (or Generator)
+### Scene Defaults
+Configure default settings for each Scene just like you would in the Scene itself. These preferences will be applied whenever you create a new Scene (or Generator).
 
-### Player
-These scenes control various player options. Min Image Size is the minimum number of pixels each dimension of an image must be (default: 200 - image must be larger than 200x200). Max in Memory is the maximum number of images to queue up for rendering. Max in History is the maximum number of images to keep in history. Both of these lists are cleared when the slideshow is stopped. Be cautious increasing the Max Loading at Once as this will degrade performance. Likewise, lowering this number may improve performance.
+### Player Settings
+These scenes control various player options. Min Image/Video Size is the minimum number of pixels each dimension of an image/video must be (default: 200 - image must be larger than 200x200). Max in Memory is the maximum number of images to queue up for rendering. Max in History is the maximum number of images to keep in history (navigating backwards and forwards). Both of these lists are cleared when the slideshow is stopped. Be cautious increasing the Max Loading at Once as this will degrade performance. Likewise, lowering this number may improve performance.
 
 ### Caching
 These settings control the caching abilities of FlipFlip. By default, FlipFlip caches 500MB of images in the `appData` directory. However, you can customize the caching dir and max size by changing values here. Turning caching off will prevent FlipFlip from reading from or writing to the cache.
@@ -274,7 +288,7 @@ Tumblr has no Read-Only mode, so read AND write access are requested. FlipFlip d
 * You should see a Success! message
 
 #### Reddit
-In order to use Reddit Subreddits/Users as sources or import your Subscriptions, you must first active FlipFlip with your account. You should only ever have to do this once.
+In order to use Reddit Subreddits/Users as sources or import your Subscriptions, you must first activate FlipFlip with your account. You should only ever have to do this once.
 
 FlipFlip does not store any user information or make any changes to your account.
 
@@ -285,8 +299,20 @@ FlipFlip does not store any user information or make any changes to your account
 * Go back to FlipFlip
 * You should see a Success! message
 
+#### Twitter
+In order to use Twitter Profiles as sources or import your Following, you must first activate FlipFlip with your account. You should only ever have to do this once.
+
+FlipFlip does not store any user information or make any changes to your account.
+
+* Click "Activate FlipFlip with Twitter"
+* Click "OK" on the confirmation dialog
+* You will be directed to Twitter.com in your browser
+* Click "Allow" to give FlipFlip permission
+* Go back to FlipFlip
+* You should see a Success! message
+
 #### Instagram
-In order to use Instagram Profiles as sources, you'll need to provide your username and password. FlipFlip does not store any user information or make changes to your account. Your login information is stored locally on your computer and is never shared with anyone or sent to any server.
+In order to use Instagram Profiles as sources, you'll need to provide your username and password. FlipFlip does not store any user information or make changes to your account. Your login information is stored locally on your computer and is never shared with anyone or sent to any server (besides Instagram, obviously).
 
 ### Backup
 Backup your FlipFlip data or restore from a previous backup.
