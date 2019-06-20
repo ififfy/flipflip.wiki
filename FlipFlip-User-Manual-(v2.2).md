@@ -10,7 +10,7 @@ _Note: Some of these features (3 & 7) will be disabled until they are relevant_
 5. Scene Generator (bold border)
 6. Sort Scenes (Alphabetically ↕️, by Date Added ↕️, by Type)
 7. Open Random Scene (Appears when at least 2 Scenes exist)
-8. [Import Scene](#8-exportimport-scenes)
+8. [Export/Import](#8-exportimport)
 9. [FlipFlip Config](#9-flipflip-config)
 
 ## 1. Scenes
