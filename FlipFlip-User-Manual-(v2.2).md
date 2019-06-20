@@ -28,6 +28,7 @@ The most important part of any Scene is its **Sources**. This is simply a list o
 * Sources can also be manually ordered by drag'n'dropping them.
 * To edit a source, click the ✏️ and then make your desired changes. _Note: Blank and duplicate sources will be automatically removed_
 * To delete a source, click the ❌.
+* To clear the cache for a source, click the <img src="https://github.com/ififfy/flipflip/raw/master/src/renderer/icons/clean.svg" alt="Clear cache" width="20" height="20">.
 * To clear _all_ sources in a scene, click "- Remove All" and confirm.
 
 For information about adding from the Library, see the [Library section](#importing-library-sources-in-scene) section below. For information about exporting/importing a Scene, see the [Export/Import](#8-exportimport-scenes) section below.
